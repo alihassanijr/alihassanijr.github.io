@@ -19,7 +19,7 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="89a47bbd-c7d8-4b9b-a6ac-35298527869e" name="Default Changelist" comment="New colors&#10;Reordered sections" />
+    <list default="true" id="89a47bbd-c7d8-4b9b-a6ac-35298527869e" name="Default Changelist" comment="Removed unused popups from the portfolio template." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -56,6 +56,7 @@
       <workItem from="1598190807222" duration="100000" />
       <workItem from="1598300778841" duration="78000" />
       <workItem from="1598336793569" duration="86000" />
+      <workItem from="1598351046946" duration="88000" />
     </task>
     <task id="LOCAL-00001" summary="Add OG &amp; Twitter">
       <created>1598190885024</created>
@@ -78,7 +79,14 @@
       <option name="project" value="LOCAL" />
       <updated>1598336820563</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Removed unused popups from the portfolio template.">
+      <created>1598351103387</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1598351103387</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -100,13 +108,14 @@
     <MESSAGE value="Add OG &amp; Twitter" />
     <MESSAGE value="New CV" />
     <MESSAGE value="New colors&#10;Reordered sections" />
-    <option name="LAST_COMMIT_MESSAGE" value="New colors&#10;Reordered sections" />
+    <MESSAGE value="Removed unused popups from the portfolio template." />
+    <option name="LAST_COMMIT_MESSAGE" value="Removed unused popups from the portfolio template." />
   </component>
   <component name="WindowStateProjectService">
-    <state x="440" y="254" key="Vcs.Push.Dialog.v2" timestamp="1598336827172">
+    <state x="440" y="254" key="Vcs.Push.Dialog.v2" timestamp="1598351125719">
       <screen x="0" y="23" width="1680" height="982" />
     </state>
-    <state x="440" y="254" key="Vcs.Push.Dialog.v2/0.23.1680.982@0.23.1680.982" timestamp="1598336827172" />
+    <state x="440" y="254" key="Vcs.Push.Dialog.v2/0.23.1680.982@0.23.1680.982" timestamp="1598351125719" />
     <state x="638" y="435" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2" timestamp="1598189594931">
       <screen x="0" y="23" width="1680" height="982" />
     </state>
