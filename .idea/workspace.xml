@@ -19,10 +19,8 @@
     <select />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="89a47bbd-c7d8-4b9b-a6ac-35298527869e" name="Default Changelist" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="89a47bbd-c7d8-4b9b-a6ac-35298527869e" name="Default Changelist" comment="New CV">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,8 +55,24 @@
       <workItem from="1598171174763" duration="683000" />
       <workItem from="1598189581435" duration="59000" />
       <workItem from="1598189789650" duration="7000" />
-      <workItem from="1598190807222" duration="50000" />
+      <workItem from="1598190807222" duration="100000" />
+      <workItem from="1598300778841" duration="78000" />
     </task>
+    <task id="LOCAL-00001" summary="Add OG &amp; Twitter">
+      <created>1598190885024</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1598190885024</updated>
+    </task>
+    <task id="LOCAL-00002" summary="New CV">
+      <created>1598300828800</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1598300828800</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -76,7 +90,16 @@
     </option>
     <option name="oldMeFiltersMigrated" value="true" />
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add OG &amp; Twitter" />
+    <MESSAGE value="New CV" />
+    <option name="LAST_COMMIT_MESSAGE" value="New CV" />
+  </component>
   <component name="WindowStateProjectService">
+    <state x="440" y="254" key="Vcs.Push.Dialog.v2" timestamp="1598300841977">
+      <screen x="0" y="23" width="1680" height="982" />
+    </state>
+    <state x="440" y="254" key="Vcs.Push.Dialog.v2/0.23.1680.982@0.23.1680.982" timestamp="1598300841977" />
     <state x="638" y="435" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2" timestamp="1598189594931">
       <screen x="0" y="23" width="1680" height="982" />
     </state>
