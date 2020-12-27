@@ -6,8 +6,23 @@
     <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://alihassanijr.com/files/HassaniCV.pdf</loc>
+  <url>
+    <loc>https://alihassanijr.com/#about</loc>
+    <lastmod>2020-12-27T07:19:02+00:00</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://alihassanijr.com/#pubs</loc>
     <lastmod>2020-12-27T07:19:02+00:00</lastmod>
     <priority>0.90</priority>
+  </url>
+  <loc>https://alihassanijr.com/#exp</loc>
+  <lastmod>2020-12-27T07:19:02+00:00</lastmod>
+  <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://alihassanijr.com/files/HassaniCV.pdf</loc>
+    <lastmod>2020-12-27T07:19:02+00:00</lastmod>
+    <priority>0.80</priority>
   </url>
 </urlset>
