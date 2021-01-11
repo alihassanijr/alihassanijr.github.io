@@ -50,7 +50,7 @@
     <div class="container">
         <p style="text-align: justify;font-size: 17px;" itemprop="description">I'm <b itemprop="alternateName">Ali Hassani, Jr</b>. I am computer science graduate, enthusiast, and researcher.</p>
         <p style="text-align: justify;font-size: 17px;">I started coding back in 2010, and went on to learn more everyday until 2016 at which point I enrolled in CS. Mainly focused on coursework and extra-curricular activities before I started doing research back in 2019. I graduated shortly after the COVID-19 breakout, and was unable to travel in order to attend graduate school, and remote learning was restricted for me. As a result, I've been mainly keeping myself busy with research, online coursework, freelance work. I've also recently started working as a machine learning engineer. I personally love coding, doing research and solving problems.</p>
-        <p style="display:none;">Date of birth: <span itemprop="birthDate">1998-11-17</span>, Gender: <span itemprop="gender">male</span></p>
+        <p hidden>Date of birth: <span itemprop="birthDate">1998-11-17</span>, Gender: <span itemprop="gender">male</span></p>
     </div>
 </section><section id="research" class="research">
     <div class="container">
@@ -172,10 +172,13 @@
             <div class="card-header">
                 2020
             </div>
-            <div class="card-body" itemscope itemtype="https://schema.org/ScholarlyArticle">
-                <h4 class="card-title" itemprop="name">DISCERN: Diversity-based Selection of Centroids for k-Estimation and Rapid Non-stochastic Clustering</h4>
-                <h5 class="text-muted card-subtitle mb-2"><span itemprop="author">Ali Hassani</span>, Amir Iranmanesh, Mahdi Eftekhari and Abbas Salemi.</h5>
-                <h6 class="card-subtitle mb-2" itemprop="publisher">International Journal of Machine Learning and Cybernetics.</h6>
+            <div class="card-body" itemprop="
+subjectOf" itemscope itemtype="https://schema.org/ScholarlyArticle">
+                <p hidden itemprop="image">https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs13042-020-01193-5/MediaObjects/13042_2020_1193_Fig4_HTML.png?as=webp</p>
+                <p hidden itemprop="logo">assets/img/discern_logo.jpg</p>
+                <h4 class="card-title" itemprop="name headline">DISCERN: Diversity-based Selection of Centroids for k-Estimation and Rapid Non-stochastic Clustering</h4>
+                <h5 class="text-muted card-subtitle mb-2"><span itemscope itemtype="https://schema.org/Person" itemprop="author"><span itemprop="name"><a class="text-primary" href="https://alihassanijr.com" itemprop="url">Ali Hassani</a></span></span>, <span itemscope itemtype="https://schema.org/Person" itemprop="author"><span itemprop="name"><a class="text-primary" href="https://scholar.google.com/citations?user=ktcoTTEAAAAJ&hl=en" itemprop="url">Amir Iranmanesh</a></span></span>, <span itemscope itemtype="https://schema.org/Person" itemprop="author"><span itemprop="name"><a class="text-primary" href="https://scholar.google.com/citations?user=e5qD3-EAAAAJ&hl=en" itemprop="url">Mahdi Eftekhari</a></span></span> and <span itemscope itemtype="https://schema.org/Person" itemprop="author"><span itemprop="name"><a class="text-primary" href="http://asalemip.ir" itemprop="url">Abbas Salemi</a></span></span>.</h5>
+                <h6 class="card-subtitle mb-2"><a href="https://www.springer.com/journal/13042" itemscope itemtype="https://schema.org/Organization" itemprop="publisher" class="text-primary"><span itemprop="name">International Journal of Machine Learning and Cybernetics</span></a>.</h6>
                 <p><b><a itemprop="sameAs" href="https://doi.org/10.1007/s13042-020-01193-5">DOI:10.1007/s13042-020-01193-5</a></b></p>
                 <p class="text-justify card-text">This project was more related to classical machine learning in general, although I believe that it could be more useful for deep embeddings. It is an offline cluster initialization method for K-Means which is a bit more complex than K-Means++,
                 but has the advantage of estimating the number of clusters more efficiently than other similar methods. This project was done primarily in the summer of 2019, and published in <span itemprop="datePublished">2020</span>.</p>
