@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html itemscope="" itemtype="https://schema.org/Person">
 
 <head>
     <meta charset="utf-8">
@@ -22,7 +22,7 @@
 
 <body id="page-top">
     <nav class="navbar navbar-light navbar-expand-lg fixed-top bg-secondary text-uppercase" id="mainNav">
-        <div class="container"><a class="navbar-brand js-scroll-trigger" href="#page-top">Ali Hassani</a><button data-toggle="collapse" data-target="#navbarResponsive" class="navbar-toggler navbar-toggler-right text-uppercase bg-primary text-white rounded" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+        <div class="container"><a class="navbar-brand js-scroll-trigger" href="#page-top" itemprop="name">Ali Hassani</a><button data-toggle="collapse" data-target="#navbarResponsive" class="navbar-toggler navbar-toggler-right text-uppercase bg-primary text-white rounded" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
                 <ul class="nav navbar-nav ml-auto">
                     <li class="nav-item mx-0 mx-lg-1"></li>
@@ -39,13 +39,16 @@
         </div>
     </nav>
     <header class="masthead bg-primary text-white text-center">
-        <div class="container"><img class="img-fluid d-block mx-auto mb-5" src="assets/img/profile.jpeg" style="width: 300px;">
-            <hr class="star-light">
-            <h2 class="font-weight-light mb-0">Computer Science Graduate and Researcher</h2>
+        <div class="container">
+            <div><img class="img-fluid d-block mx-auto mb-5" src="assets/img/profile.jpeg" style="width: 300px;" itemprop="image">
+                <h1 itemprop="alternateName">Ali Hassani, Jr</h1>
+                <hr class="star-light">
+                <h2 class="font-weight-light mb-0" itemprop="jobTitle">Computer Science Researcher</h2>
+            </div>
         </div>
     </header><section id="about" class="about text-white">
     <div class="container">
-        <p style="text-align: justify;font-size: 17px;">I'm Ali Hassani, Jr. I am computer science graduate, enthusiast, and researcher.</p>
+        <p style="text-align: justify;font-size: 17px;" itemprop="description">I'm Ali Hassani, Jr. I am computer science graduate, enthusiast, and researcher.</p>
         <p style="text-align: justify;font-size: 17px;">I started coding back in 2010, and went on to learn more everyday until 2016 at which point I enrolled in CS. Mainly focused on coursework and extra-curricular activities before I started doing research back in 2019. I graduated shortly after the COVID-19 breakout, and was unable to travel in order to attend graduate school, and remote learning was restricted for me. As a result, I've been mainly keeping myself busy with research, online coursework, freelance work. I've also recently started working as a machine learning engineer. I personally love coding, doing research and solving problems.</p>
     </div>
 </section><section id="research" class="research">
@@ -56,7 +59,7 @@
     <div class="container">
         <p style="text-align: justify;font-size: 17px;">I am mainly interested in computer vision, and language processing. Most of my research has usually been in unsupervised or weakly-supervised settings, since I am most interested in eliminating the requirement for human supervision in every sense of the word from ML.</p>
             <p>
-            I began doing research in late 2018 under the supervision of <a href="http://asalemip.ir">Prof. Abbas Salemi</a>, at the Mahani Mathematical Research Center. For a short time my research mainly consisted of clustering methods (check out <strong>DISCERN</strong> below in publications), spectral embedding as well as
+            I began doing research in late 2018 under the supervision of <a href="http://asalemip.ir" itemprop="colleague">Prof. Abbas Salemi</a>, at the Mahani Mathematical Research Center. For a short time my research mainly consisted of clustering methods (check out <strong>DISCERN</strong> below in publications), spectral embedding as well as
             latent semantic analysis and text clustering (check my <a href="https://github.com/ali-nsua/">GitHub</a> for PyTorch implementations of even classical ML methods which could benefit from all the CUDA greatness). Shortly after I moved on more towards computer vision.</p>
     </div>
 </section><section id="exp" class="exp">
@@ -70,7 +73,7 @@
               <h5 class="mb-1">BS in Computer Science</h5>
               <small>Oct. '16 - Aug. '20</small>
             </div>
-            <h6 class="mb-1">Department of Computer Science, Shahid Bahonar University of Kerman (SBUK)</h6>
+            <h6 class="mb-1" itemprop="alumniOf">Department of Computer Science, Shahid Bahonar University of Kerman</h6>
             <p class="mb-1">3.81 CGPA (18.12/20), 3.94 Major GPA</p>
             <small>Ranked 1st among 50+ students, undergraduate researcher and teaching assistant.</small>
           </a>
@@ -84,7 +87,7 @@
         <div class="list-group">
           <a href="#" class="list-group-item list-group-item-action flex-column align-items-start">
             <div class="d-flex w-100 justify-content-between">
-              <h5 class="mb-1">Research Assistant</h5>
+              <h5 class="mb-1" itemprop="affiliation">Research Assistant</h5>
               <small>Since 2019</small>
             </div>
             <h6 class="mb-1">Mahani Mathematical Research Center</h6>
@@ -105,7 +108,7 @@
           <a href="#" class="list-group-item list-group-item-action flex-column align-items-start">
             <div class="d-flex w-100 justify-content-between">
               <h5 class="mb-1">Machine Learning Engineer</h5>
-              <small>Since Sept. 2020</small>
+              <small>From Sept. to Dec. 2020</small>
             </div>
             <div class="d-flex w-100 justify-content-between">
               <h6 class="mb-1">Zaravand Computer Co.</h6>
@@ -187,17 +190,17 @@
             <div class="row row-cols-2 row-cols-sm-1 row-cols-md-2 row-cols-lg-2 row-cols-xl-2">
                 <div class="col-md-4 align-self-center mb-5 mb-lg-0">
                     <ul class="list-inline" style="text-align: center;">
-                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://www.linkedin.com/in/alihassanijr/" target="_blank"><i class="fa fa-linkedin fa-fw"></i></a></li>
-                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://github.com/ali-nsua/" target="_blank"><i class="fa fa-github fa-fw"></i></a></li>
-                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://scholar.google.com/citations?user=Ndu0dUcAAAAJ&amp;hl=en" target="_blank"><i class="fa fa-graduation-cap fa-fw"></i></a></li>
+                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://www.linkedin.com/in/alihassanijr/" target="_blank" itemprop="sameAs"><i class="fa fa-linkedin fa-fw"></i></a></li>
+                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://github.com/ali-nsua/" target="_blank" itemprop="sameAs"><i class="fa fa-github fa-fw"></i></a></li>
+                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://scholar.google.com/citations?user=Ndu0dUcAAAAJ&amp;hl=en" target="_blank" itemprop="sameAs"><i class="fa fa-graduation-cap fa-fw"></i></a></li>
                         <li class="list-inline-item"></li>
                     </ul>
                 </div>
                 <div class="col-md-4 align-self-center mb-5 mb-lg-0">
                     <ul class="list-inline" style="text-align: center;">
-                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://www.facebook.com/alihassanijr" target="_blank"><i class="fa fa-facebook fa-fw"></i></a></li>
-                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://twitter.com/AliHassaniJr" target="_blank"><i class="fa fa-twitter fa-fw"></i></a></li>
-                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="http://instagram.com/alihassanijr" target="_blank"><i class="fa fa-instagram fa-fw"></i></a></li>
+                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://www.facebook.com/alihassanijr" target="_blank" itemprop="sameAs"><i class="fa fa-facebook fa-fw"></i></a></li>
+                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="https://twitter.com/AliHassaniJr" target="_blank" itemprop="sameAs"><i class="fa fa-twitter fa-fw"></i></a></li>
+                        <li class="list-inline-item"><a class="btn btn-outline-light btn-social text-center rounded-circle" role="button" href="http://instagram.com/alihassanijr" target="_blank" itemprop="sameAs"><i class="fa fa-instagram fa-fw"></i></a></li>
                         <li class="list-inline-item"></li>
                     </ul>
                 </div>
