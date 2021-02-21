@@ -61,18 +61,13 @@ a:hover {
   background-color: #222831;
 }
 
-.research {
-  background-color: #222831;
+.about {
+  background-color: #15181e;
   color: #fff;
 }
 
 .exp {
   background-color: #eeeeee;
-}
-
-.about {
-  background-color: #00adb5;
-  padding: 5rem 0;
 }
 
 hr.star-dark:after, hr.star-light:after {
