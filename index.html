@@ -19,16 +19,19 @@
     <div class="row align-items-center">
         <div class="col-lg-8 col-md-6 col-sm-12 text-center">
             <h1>Ali Hassani</h1>
-            <p class="author">CS PhD student at Georgia Tech</p>
+            <p class="author">Computer science PhD student at Georgia Tech</p>
             <p class="abstract text-justify">
                 I am a computer science PhD student at Georgia Tech, and am advised by 
                 Prof. <a href="https://www.humphreyshi.com/">Humphrey Shi</a>.
-                My primary research interest is studying deep learning architectures, specifically attention-based models.
-                Check out my recent CVPR 2023 paper on a new sliding window attention module, 
+                I'm primarily interested in attention-based models, focusing on their application in computer vision.
+                It spans all the way from infrastructure and system co-design, to designing new architectures based on
+                attention for computer vision. My longest running project has been providing fast and efficient implementations
+                of
                 <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Hassani_Neighborhood_Attention_Transformer_CVPR_2023_paper.html">
-                    Neighborhood Attention Transformer
-                </a>
-                and its extension, <a href="https://arxiv.org/abs/2209.15001">DiNAT</a>.
+                    Neighborhood Attention</a>,
+                a sliding window attention primitive that allows fine-grained control over attention span, drawing a spectrum
+                of possible attention patterns between linear projection and self attention.
+                Check out <a href="https://github.com/SHI-Labs/NATTEN">NATTEN</a> for more details.
             </p>
             <p class="text-center">
                 <a href="https://github.com/alihassanijr">GitHub</a> /
@@ -46,6 +49,30 @@
     <div class="title row">
         <div class="col-lg-12">
             <p class="h2">Select publications &#38; preprints</p>
+        </div>
+    </div>
+    <div class="row" id="pub-fna">
+        <div class="col-lg-1">
+            <p>2024</p>
+        </div>
+        <div class="col-lg-7 col-sm-12">
+            <p class="paper-title"><a href="https://arxiv.org/abs/2403.04690">
+                    Faster Neighborhood Attention: Reducing the O(n^2) Cost of Self Attention at the Threadblock Level
+                </a></p>
+            <p class="font-italic">
+                <b>Ali Hassani</b>,
+                Wen-Mei Hwu, and
+                <a href="https://www.humphreyshi.com/">Humphrey Shi</a>.</p>
+        </div>
+        <div class="col-lg-2 col-sm-6 mt-lg-2">
+            <p>
+              <a href="https://arxiv.org/abs/2403.04690"><img src="https://img.shields.io/badge/arXiv-2403.04690-orange" /></a>
+            </p>
+        </div>
+        <div class="col-lg-2 col-sm-6 mt-lg-2">
+            <p>
+              <a class="github-button" href="https://github.com/SHI-Labs/NATTEN" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-star" data-show-count="true" aria-label="Star SHI-Labs/NATTEN on GitHub">GitHub</a>
+            </p>
         </div>
     </div>
     <div class="row" id="pub-nat">
