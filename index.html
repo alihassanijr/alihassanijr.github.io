@@ -3,11 +3,11 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="twitter:description" content="I'm Ali Hassani, computer science PhD student at Georgia Tech. My primary research interest is machine learning systems and efficient deep learning architectures.">
-    <meta name="description" content="I'm Ali Hassani, computer science PhD student at Georgia Tech. My primary research interest is machine learning systems and efficient deep learning architectures.">
+    <meta name="twitter:description" content="I'm Ali Hassani, computer science PhD student at Georgia Tech working on high performance AI architecture.">
+    <meta name="description" content="I'm Ali Hassani, computer science PhD student at Georgia Tech working on high performance AI architecture.">
     <meta property="og:type" content="website">
     <meta name="twitter:title" content="Ali Hassani">
-    <meta property="og:description" content="I'm Ali Hassani, computer science PhD student at Georgia Tech. My primary research interest is machine learning systems and efficient deep learning architectures.">
+    <meta property="og:description" content="I'm Ali Hassani, computer science PhD student at Georgia Tech working on high performance AI architecture.">
     <title>Ali Hassani</title>
     <link rel="stylesheet" href="assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/style.min.css">
@@ -19,34 +19,25 @@
     <div class="row align-items-center">
         <div class="col-lg-8 col-md-6 col-sm-12 text-center">
             <h1>Ali Hassani</h1>
-            <p class="author">Computer science PhD student at Georgia Tech</p>
+            <p class="author">Computer Science PhD student at Georgia Tech</p>
             <p class="abstract text-justify">
-              I am a computer science PhD student at Georgia Tech, and am advised by 
+              I am a computer science PhD student at Georgia Tech advised by 
               Prof. <a href="https://www.humphreyshi.com/">Humphrey Shi</a>.
-              I received my master's degree from 
-              <a href="https://uoregon.edu">University of Oregon</a> under Prof. Shi, and my
-              undergraduate from University of Kerman, where I did research under
-              Prof. <a href="https://scholar.google.com/citations?user=67iWHLoAAAAJ&hl=en">Abbas Salemi</a>.
-              I'm interested in a wide range of topics concerning Deep Learning, Computer Vision,
-              and High Performance Computing.
-              My research started out with classical unsupervised ML methods during my
-              undergraduate, and deep learning and computer vision in PhD, and shifted into
-              machine learning systems, system co-design, and high performance computing.
-              I've been fortunate to have interned at HippoML (under <a href="https://scholar.google.com/citations?user=nHh9PSsAAAAJ&hl=en">Bing Xu</a>) and 
-              <a href="https://www.nvidia.com">NVIDIA</a> (mentored by <a href="https://www.linkedin.com/in/haichengwu">Haicheng Wu</a>). 
-              My goal is to contribute to help scale up current and future AI and general-purpose
-              computing systems.
-              My longest running research project is
-              <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Hassani_Neighborhood_Attention_Transformer_CVPR_2023_paper.html">
-                  Neighborhood Attention</a>,
-              a multi-axis sliding window attention pattern that allows fine-grained
-              control over attention span, drawing a spectrum of possible attention patterns
-              between linear projection and self attention.
-              Most of my research has involved designing deep learning architectures based on
-              Neighborhood Attention, scaling them up, and most importantly, 
-              accelerating it for general-purpose accelerators, namely NVIDIA GPUs.
-              Check out our open-source project <a href="https://github.com/SHI-Labs/NATTEN">NATTEN</a> for more details.
-              I've also contributed to open source projects such as <a href="https://github.com/NVIDIA/cutlass/">CUTLASS</a>.
+              My primary research area is <b>High Performance AI Architecture</b>,
+              which involves making fast and efficient AI, from neural network architecture down
+              to computer architecture.
+              Since 2021, I've been working on <a href="https://github.com/SHI-Labs/NATTEN">NATTEN</a>, a
+              solution for fast multi-dimensional sparse attention.
+              In our most recent paper,
+              <a href="https://arxiv.org/abs/2504.16922">Generalized Neighborhood Attention</a>,
+              we discuss outstanding challenges in sparse attention infrastructure,
+              and our proposed solutions, which involve both an analytical study, and a fast
+              implementation achieving the maximum speedup theoretically possible.
+
+              I've been fortunate to have worked at HippoML and
+              <a href="https://www.nvidia.com">NVIDIA</a> (both in production and research), through
+              which I've been exposed to some of the most challenging problems in high performance
+              AI.
             </p>
             <p class="text-center">
                 <a href="https://github.com/alihassanijr">GitHub</a> /
@@ -66,6 +57,52 @@
             <p class="h2">Select publications &#38; preprints</p>
         </div>
     </div>
+
+    <!-- GNA begin -->
+    <div class="row" id="pub-gna">
+        <div class="col-lg-1">
+            <p>2025</p>
+        </div>
+        <div class="col-lg-7 col-sm-12">
+            <p class="paper-title"><a href="https://arxiv.org/abs/2504.16922">
+                Generalized Neighborhood Attention: Multi-dimensional Sparse Attention at the Speed of Light
+                </a></p>
+            <p class="font-italic">
+                <b>Ali Hassani</b>,
+                Fengzhe Zhou,
+                Aditya Kane,
+                Jiannan Huang,
+                Chieh-Yun Chen,
+                Min Shi,
+                Steven Walton,
+                Markus Hoehnerbach,
+                Vijay Thakkar,
+                Michael Isaev,
+                Qinsheng Zhang,
+                Bing Xu,
+                Haicheng Wu,
+                Wen-mei Hwu,
+                Ming-Yu Liu, and
+                Humphrey Shi.</p>
+            <p>Preprint.</p>
+        </div>
+        <div class="col-lg-2 col-sm-6 mt-lg-2">
+            <p>
+              <a href="https://arxiv.org/abs/2504.16922"><img src="https://img.shields.io/badge/arXiv-2504.16922-orange" /></a>
+            </p>
+        </div>
+        <div class="col-lg-2 col-sm-6 mt-lg-2">
+            <p>
+              <a class="github-button"
+                href="https://github.com/SHI-Labs/NATTEN"
+                data-color-scheme="no-preference: light; light: light; dark: dark;"
+                data-icon="octicon-star" data-show-count="true"
+                aria-label="Star SHI-Labs/NATTEN on GitHub">GitHub</a>
+            </p>
+        </div>
+    </div>
+    <!-- GNA end -->
+
     <div class="row" id="pub-fna">
         <div class="col-lg-1">
             <p>2024</p>
@@ -77,7 +114,7 @@
             <p class="font-italic">
                 <b>Ali Hassani</b>,
                 Wen-Mei Hwu, and
-                <a href="https://www.humphreyshi.com/">Humphrey Shi</a>.</p>
+                Humphrey Shi.</p>
             <p>NeurIPS 2024.</p>
         </div>
         <div class="col-lg-2 col-sm-6 mt-lg-2">
@@ -99,10 +136,10 @@
             <p class="paper-title"><a href="https://openaccess.thecvf.com/content/CVPR2023/html/Hassani_Neighborhood_Attention_Transformer_CVPR_2023_paper.html">Neighborhood Attention Transformer</a></p>
             <p class="font-italic">
                 <b>Ali Hassani</b>,
-                <a href="https://stevenwalton.github.io/">Steven Walton</a>,
-                <a href="https://chrisjuniorli.github.io/">Jiachen Li</a>,
-                <a href="https://mrshenli.github.io/">Shen Li</a>, and
-                <a href="https://www.humphreyshi.com/">Humphrey Shi</a>.</p>
+                Steven Walton,
+                Jiachen Li,
+                Shen Li, and
+                Humphrey Shi.</p>
             <p>CVPR 2023.</p>
         </div>
         <div class="col-lg-2 col-sm-6 mt-lg-2">
@@ -124,7 +161,7 @@
             <p class="paper-title"><a href="https://arxiv.org/abs/2209.15001">Dilated Neighborhood Attention Transformer</a></p>
             <p class="font-italic">
                 <b>Ali Hassani</b>, and
-                <a href="https://www.humphreyshi.com/">Humphrey Shi</a>.</p>
+                Humphrey Shi.</p>
             <p>Preprint.</p>
         </div>
         <div class="col-lg-2 col-sm-6 mt-lg-2">
@@ -147,9 +184,9 @@
             <p class="font-italic">
             <a href="https://stevenwalton.github.io/">Steven Walton</a>,
                 <b>Ali Hassani</b>,
-                <a href="https://github.com/xingqian2018">Xingqian Xu</a>,
-                <a href="https://vita-group.github.io/">Zhangyang Wang</a>, and
-                <a href="https://www.humphreyshi.com/">Humphrey Shi</a>.</p>
+                Xingqian Xu,
+                Zhangyang Wang, and
+                Humphrey Shi.</p>
             <p>Preprint.</p>
         </div>
         <div class="col-lg-2 col-sm-6 mt-lg-2">
@@ -171,11 +208,11 @@
             <p class="paper-title"><a href="https://arxiv.org/abs/2104.05704">Escaping the Big Data Paradigm with Compact Transformers</a></p>
             <p class="font-italic">
                 <b>Ali Hassani<sup>*</sup></b>,
-                <a href="https://stevenwalton.github.io/">Steven Walton<sup>*</sup></a>,
-                <a href="https://itsshnik.github.io/">Nikhil Shah</a>,
-                <a href="https://github.com/Walleclipse">Abulikemu Abuduweili</a>,
-                <a href="https://chrisjuniorli.github.io/">Jiachen Li</a>, and
-                <a href="https://www.humphreyshi.com/">Humphrey Shi</a>.</p>
+                Steven Walton<sup>*</sup>,
+                Nikhil Shah,
+                Abulikemu Abuduweili,
+                Jiachen Li, and
+                Humphrey Shi.</p>
             <p>Preprint.</p>
         </div>
         <div class="col-lg-2 col-sm-6 mt-lg-2">
@@ -201,7 +238,7 @@
             <p>Since 12/2024</p>
         </div>
         <div class="col-lg-8 col-sm-12">
-            <p class="position-title"><a href="https://www.nvidia.com/">NVIDIA</a></p>
+            <p class="position-title"><a href="https://www.nvidia.com/en-us/research/">NVIDIA Research</a>, <a href="https://research.nvidia.com/labs/dir/">Deep Imagination Research</a></p>
             <p>Research Intern</p>
         </div>
     </div>
@@ -210,7 +247,7 @@
             <p>05/2024 - 08/2024</p>
         </div>
         <div class="col-lg-8 col-sm-12">
-            <p class="position-title"><a href="https://www.nvidia.com/">NVIDIA</a></p>
+            <p class="position-title"><a href="https://www.nvidia.com/">NVIDIA</a>, <a href="https://github.com/NVIDIA/cutlass/">CUTLASS</a></p>
             <p>Software Performance Engineering Intern</p>
         </div>
     </div>
@@ -255,7 +292,7 @@
             <p>2019 to 2021</p>
         </div>
         <div class="col-lg-8 col-sm-12">
-            <p class="position-title">Mahani Mathematical Research Center</p>
+            <p class="position-title">University of Kerman, Mahani Mathematical Research Center</p>
             <p>Undergraduate Researcher</p>
         </div>
     </div>
@@ -312,6 +349,7 @@
         </div>
         <div class="col-lg-7 col-sm-12">
             <p class="position-title">PhD in Computer Science</p>
+            <p>Advised by Prof. <a href="https://www.humphreyshi.com/">Humphrey Shi</a></p>
         </div>
         <div class="col-lg-3 col-sm-12">
             <p><a href="https://ic.gatech.edu/">Georgia Tech</a></p>
@@ -323,6 +361,7 @@
         </div>
         <div class="col-lg-7 col-sm-12">
             <p class="position-title">M.S. in Computer Science</p>
+            <p>Advised by Prof. <a href="https://www.humphreyshi.com/">Humphrey Shi</a></p>
         </div>
         <div class="col-lg-3 col-sm-12">
             <p><a href="https://cs.uoregon.edu">University of Oregon</a></p>
@@ -334,6 +373,7 @@
         </div>
         <div class="col-lg-7 col-sm-12">
             <p class="position-title">B.S. in Computer Science</p>
+            <p>Research advisor: Prof. <a href="https://scholar.google.com/citations?user=67iWHLoAAAAJ&hl=en">Abbas Salemi</a></p>
         </div>
         <div class="col-lg-3 col-sm-12">
             <p>University of Kerman</p>
