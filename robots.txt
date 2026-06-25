@@ -1,0 +1,5 @@
+# everyone welcome. crawl freely.
+User-agent: *
+Allow: /
+
+Sitemap: https://alihassanijr.com/sitemap.xml
